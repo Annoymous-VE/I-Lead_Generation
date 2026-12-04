@@ -1,0 +1,23 @@
+[project]
+name = "ve-lead-search-agent"
+version = "0.1.0"
+description = "V7 Search Agent (Lead Finder) using CrewAI, Groq primary + Gemini fallback, and DDGS"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "crewai[google-genai,litellm]>=0.100.0",
+    "crewai-tools>=0.36.0",
+    "ddgs>=9.0",
+    "groq>=0.15.0",
+    "httpx>=0.27.0",
+    "beautifulsoup4>=4.12.0",
+    "python-dotenv>=1.0.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+

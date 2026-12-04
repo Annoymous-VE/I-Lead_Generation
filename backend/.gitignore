@@ -1,0 +1,15 @@
+# Secrets & local configuration
+.env
+*credentials*.json
+service_account*.json
+
+# Python virtual environment & caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Generated lead outputs & logs
+output/
+logs/
+*.log
