@@ -1,5 +1,7 @@
 # Secrets & local configuration
 .env
+.env.*
+!.env.example
 *credentials*.json
 service_account*.json
 
@@ -8,6 +10,7 @@ service_account*.json
 __pycache__/
 *.py[cod]
 .pytest_cache/
+.crewai/
 
 # Generated lead outputs & logs
 output/
