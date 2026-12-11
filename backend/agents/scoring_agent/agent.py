@@ -71,7 +71,7 @@ def build_scoring_agent_crew(
             "inventing facts."
         ),
         backstory=(
-            "You are a senior B2B qualification analyst for Virtual Employee (VE). "
+            "You are a senior B2B qualification analyst person for Virtual Employee (VE). "
             "You inspect verified job postings, company descriptions, and public-web "
             "enrichment evidence. You immediately disqualify staffing/recruiting/BPO/outsourcing "
             "agencies and freelancer marketplaces. Both remote and on-site job postings are "
